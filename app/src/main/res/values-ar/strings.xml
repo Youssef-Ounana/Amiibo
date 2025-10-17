@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Amiibo</string>
+    <string name="question_nom">ما اسم الشخصية</string>
+    <string name="question_game_serie">لأي لعبة تنتمي الشخصية</string>
+    <string name="jouer">بدء اللعب</string>
+    <string name="s_lection_des_s_ries">اختيار الالعاب</string>
+    <string name="question">سؤال</string>
+    <string name="tout_s_lectionner">اختيار الكل</string>
+    <string name="valider">تاكيد</string>
+    <string name="desectioner">إلغاء تحديد الكل</string>
+</resources>

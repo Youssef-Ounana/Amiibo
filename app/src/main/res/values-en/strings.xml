@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Amiibo</string>
+    <string name="question_nom">What is the name of this character?</string>
+    <string name="question_game_serie">Which game series does this character appear in?</string>
+    <string name="jouer">Play</string>
+    <string name="s_lection_des_s_ries">Select Series</string>
+    <string name="question">Question</string>
+    <string name="tout_s_lectionner">select all</string>
+    <string name="valider">validate</string>
+    <string name="desectioner">deselect all</string>
+</resources>

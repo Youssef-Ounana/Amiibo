@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- 🔙 Bouton retour -->
+    <item
+        android:id="@+id/menu_back"
+        android:title="Retour"
+        android:icon="@drawable/baseline_home_24"
+        app:showAsAction="always" />
+
+    <!-- 🔄 Réinitialiser le score -->
+    <item
+        android:id="@+id/menu_reset"
+        android:title="Réinitialiser"
+        android:icon="@drawable/ic_baseline_restart_alt_24"
+        app:showAsAction="always" />
+
+</menu>

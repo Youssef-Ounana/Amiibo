@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Amiibo</string>
+    <string name="question_nom">Quel est le nom de ce personnage ?</string>
+    <string name="question_game_serie">Dans quelle série apparaît ce personnage ?</string>
+    <string name="jouer">Jouer</string>
+    <string name="s_lection_des_s_ries">Sélection des séries</string>
+    <string name="question">Question</string>
+    <string name="tout_s_lectionner">Tout sélectionner</string>
+    <string name="valider">Valider</string>
+    <string name="desectioner">tout désélectionner</string>
+</resources>
